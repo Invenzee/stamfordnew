@@ -27,6 +27,9 @@ export const metadata: Metadata = {
   title: "Stamford Publishers",
   description:
     "Stamford Publishers - Professional publishing, editing, marketing, and distribution services for authors.",
+  verification: {
+    google: "iHXxHvU1Q8-W46SWFjYGHWx5KMxP2gXDsx6ZiQtp5ZY",
+  },
   icons: {
     icon: [
       { url: "/favicon.ico", type: "image/x-icon", sizes: "any" },
