@@ -5,15 +5,45 @@ import MobileMenu from "@/components/MobileMenu";
 import ServicesDropdown from "@/components/ServicesDropdown";
 import { routes } from "@/data/routes";
 
-export default function Header() {
+export default function Header({ festive = false }: { festive?: boolean }) {
   return (
     <>
-      <header className="fixed top-0 left-0 right-0 z-50 w-full bg-white shadow-sm">
-        <div className="h-1 bg-black" />
+      <header
+        className={`fixed top-0 left-0 right-0 z-50 w-full shadow-sm ${
+          festive ? "xmas-header overflow-hidden" : "bg-white"
+        }`}
+      >
+        {festive ? (
+          <>
+            <Image
+              src="/christmas/garland.jpg"
+              alt=""
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-center"
+            />
+            <div className="xmas-header-wash" aria-hidden="true" />
+          </>
+        ) : (
+          <div className="h-1 bg-black" />
+        )}
 
-        <div className="border-b border-black/5">
+        <div
+          className={`relative z-10 ${festive ? "xmas-bar" : "border-b border-black/5"}`}
+        >
           <div className="site-container flex items-center justify-between gap-6 py-4">
-            <Link href="/" className="flex shrink-0 items-center">
+            <Link href="/" className="flex shrink-0 items-center gap-2.5">
+              {festive && (
+                <Image
+                  src="/christmas/holly.jpg"
+                  alt=""
+                  width={44}
+                  height={44}
+                  priority
+                  className="h-11 w-11 rounded-full object-cover ring-2 ring-[#f6e7c1]"
+                />
+              )}
               <Image
                 src="/zesty-logo.png"
                 alt="Stamford Publishers"
@@ -63,7 +93,7 @@ export default function Header() {
           </div>
         </div>
       </header>
-      <div className="h-[93px]" aria-hidden="true" />
+      <div className={festive ? "h-[88px]" : "h-[93px]"} aria-hidden="true" />
     </>
   );
 }

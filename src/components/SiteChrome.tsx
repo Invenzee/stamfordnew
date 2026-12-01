@@ -26,7 +26,7 @@ export default function SiteChrome({
 
   return (
     <>
-      <Header />
+      <Header festive={pathname === "/"} />
       {children}
       <Footer />
       <PopupForm />

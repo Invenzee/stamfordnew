@@ -521,3 +521,125 @@ h6 {
 .form-select-arrow-white {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23ffffff' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
 }
+
+/* Homepage Christmas theme — header and hero only */
+.xmas-header {
+  background: #ffffff;
+}
+
+.xmas-header-wash {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.88);
+  pointer-events: none;
+}
+
+.xmas-header .xmas-bar nav > a,
+.xmas-header .xmas-bar nav > div > button,
+.xmas-header .xmas-bar button[aria-label="Open menu"] {
+  color: #12382c;
+}
+
+.xmas-header .xmas-bar .text-primary {
+  color: #8f1d32;
+}
+
+.xmas-header .bg-about-section-bg {
+  background: #fffaf3;
+}
+
+.xmas-header .xmas-bar .btn-secondary {
+  background: #12382c;
+  color: #ffffff;
+}
+
+.xmas-header .xmas-bar .btn-secondary:hover {
+  background: #0c2820;
+}
+
+.xmas-header .xmas-bar .btn-primary {
+  background: linear-gradient(135deg, #d4b36a 0%, #8d6a22 100%);
+  color: #1c1406;
+}
+
+.xmas-header .xmas-bar .btn-primary:hover {
+  background: linear-gradient(135deg, #c4a15a 0%, #6f5218 100%);
+}
+
+.xmas-hero {
+  background-color: #f7f1e6;
+}
+
+.xmas-hero-wash {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 250, 244, 0.94) 0%,
+    rgba(255, 248, 240, 0.84) 46%,
+    rgba(255, 246, 236, 0.5) 70%,
+    rgba(14, 48, 38, 0.12) 100%
+  );
+}
+
+.xmas-kicker {
+  color: #8f1d32;
+}
+
+.xmas-feature {
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(198, 161, 90, 0.45);
+  box-shadow: 0 8px 20px rgba(18, 56, 44, 0.06);
+}
+
+.xmas-form {
+  border: 1px solid rgba(198, 161, 90, 0.6);
+  box-shadow: 0 18px 40px rgba(18, 40, 30, 0.16);
+}
+
+.xmas-form-head {
+  background: linear-gradient(135deg, #146b45 0%, #0e3b2e 62%, #7a1d32 140%);
+}
+
+.xmas-hero .btn-primary {
+  background: linear-gradient(135deg, #b4233a 0%, #7c1d32 100%);
+  color: #ffffff;
+}
+
+.xmas-hero .btn-primary:hover {
+  background: linear-gradient(135deg, #9a1d32 0%, #5e1426 100%);
+}
+
+.xmas-hero .btn-secondary {
+  background: #12382c;
+  color: #ffffff;
+}
+
+.xmas-hero .btn-secondary:hover {
+  background: #0c2820;
+}
+
+.xmas-hero input:focus,
+.xmas-hero textarea:focus {
+  border-color: #146b45;
+}
+
+.xmas-snow span {
+  position: absolute;
+  top: -12px;
+  border-radius: 999px;
+  background: #ffffff;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.9);
+  opacity: 0.85;
+  animation-name: xmas-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes xmas-fall {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(105vh);
+  }
+}
