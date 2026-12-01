@@ -54,12 +54,12 @@ export default function Header({ festive = false }: { festive?: boolean }) {
               </nav>
 
               <div className="flex items-center gap-2.5 sm:gap-3">
-                <ChatButton className="btn btn-secondary btn-md-pill btn-heading px-4">
+                <ChatButton className="btn btn-secondary btn-md-pill btn-heading header-bar-btn px-4">
                   Chat Now
                 </ChatButton>
                 <Link
                   href={routes.manuscript}
-                  className="btn btn-primary btn-md-pill btn-quote hidden whitespace-nowrap lg:inline-flex px-4 xl:px-5"
+                  className="btn btn-primary btn-md-pill btn-quote header-bar-btn whitespace-nowrap px-4 xl:px-5"
                 >
                   Submit Manuscript
                 </Link>

@@ -370,6 +370,12 @@ h6 {
   cursor: not-allowed;
 }
 
+@media (max-width: 1023px) {
+  .header-bar-btn {
+    display: none;
+  }
+}
+
 .btn-primary {
   background: linear-gradient(
     135deg,
