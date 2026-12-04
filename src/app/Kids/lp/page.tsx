@@ -963,7 +963,7 @@ export default function ChildrensBookLpPage() {
               <ScrollReveal variants={scaleIn} delay={0.15}>
                 <div className="rounded-2xl border-2 border-[#FDD835] bg-white p-5 transition-shadow duration-300 hover:shadow-xl sm:p-6 lg:p-8">
                   <h2 className="mb-2 text-left text-xl font-bold leading-tight text-[#111] sm:text-2xl lg:text-[26px]">
-                    Claim 30% OFF Today!
+                    Claim 60% OFF Today!
                   </h2>
                   <p className="mb-6 text-left text-sm leading-relaxed text-[#111] sm:text-[15px]">
                     Sign up right now for availing limited-time discount.

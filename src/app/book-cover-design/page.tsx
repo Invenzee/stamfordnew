@@ -54,7 +54,7 @@ export default function BookCoverDesignPage() {
         subheading="Stamford Publishers helps your book stand out with professional design that captures your story and connects with readers."
         features={features}
         formTitle="Let's Get Started"
-        formSubtitle="Special Offer: Up to 30% Off"
+        formSubtitle="Special Offer: Up to 60% Off"
         formIdPrefix="cover-design"
       />
       <ServiceGrowthSection

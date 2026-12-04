@@ -75,7 +75,7 @@ export default function PopupForm() {
             Let&apos;s Get Started
           </h2>
           <p className="mt-1 font-body text-sm text-white/90">
-            Special Offer: Up to 30% Off
+            Special Offer: Up to 60% Off
           </p>
         </div>
 

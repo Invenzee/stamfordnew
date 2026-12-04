@@ -125,7 +125,7 @@ export default function AuthorWebsitePage() {
         subheading="Stamford Publishers helps authors build a professional online presence designed to connect with readers and support their publishing goals."
         features={features}
         formTitle="Let's Get Started"
-        formSubtitle="Special Offer: Up to 30% Off"
+        formSubtitle="Special Offer: Up to 60% Off"
         formIdPrefix="author-website"
         callButtonLabel="(562) 573-2551"
       />

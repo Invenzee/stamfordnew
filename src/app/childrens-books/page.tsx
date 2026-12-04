@@ -125,7 +125,7 @@ export default function ChildrensBooksPage() {
         subheading="Whether you're publishing your first children's book or adding to your portfolio, Stamford Publishers delivers comprehensive publishing solutions designed around your unique goals."
         features={features}
         formTitle="Let's Get Started"
-        formSubtitle="Special Offer: Up to 30% Off"
+        formSubtitle="Special Offer: Up to 60% Off"
         formIdPrefix="childrens-books"
         callButtonLabel="(562) 573-2551"
       />

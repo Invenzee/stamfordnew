@@ -135,7 +135,7 @@ export default function BookMarketingPage() {
         subheading="From strategy development to campaign execution, Stamford Publishers helps authors build meaningful connections with their target audience."
         features={features}
         formTitle="Let's Get Started"
-        formSubtitle="Special Offer: Up to 30% Off"
+        formSubtitle="Special Offer: Up to 60% Off"
         formIdPrefix="marketing"
       />
       <ServiceGrowthSection

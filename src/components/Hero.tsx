@@ -146,7 +146,7 @@ export default function Hero() {
                   Let&apos;s Get Started
                 </h2>
                 <p className="mt-1 font-body text-sm text-white/90">
-                  Holiday Offer: Up to 30% Off
+                  Holiday Offer: Up to 60% Off
                 </p>
               </div>
 

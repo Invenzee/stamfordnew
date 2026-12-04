@@ -108,7 +108,7 @@ export default function AudiobookPage() {
         subheading="Bring your story to life in audio format and reach more listeners through professional audiobook production."
         features={features}
         formTitle="Let's Get Started"
-        formSubtitle="Special Offer: Up to 30% Off"
+        formSubtitle="Special Offer: Up to 60% Off"
         formIdPrefix="audiobook"
         callButtonLabel="(562) 573-2551"
       />

@@ -131,7 +131,7 @@ export default function BookPublishingPage() {
         subheading="Stamford Publishers delivers comprehensive publishing solutions designed around your unique goals, guiding you through every stage with expert support."
         features={features}
         formTitle="Let's Get Started"
-        formSubtitle="Special Offer: Up to 30% Off"
+        formSubtitle="Special Offer: Up to 60% Off"
         formIdPrefix="publishing"
         callButtonLabel="(562) 573-2551"
       />

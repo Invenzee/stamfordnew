@@ -35,7 +35,7 @@ export default function PricingPopup({ open, plan, onClose }: PricingPopupProps)
             <path d="M6 6l12 12M18 6L6 18" />
           </svg>
         </button>
-        <span className="form-flag">30% off this month</span>
+        <span className="form-flag">60% off this month</span>
         <p className="sp-modal-plan">Selected plan: <b>{plan}</b></p>
         <h2 id="sp-modal-title">Get pricing for {plan}</h2>
         <p>

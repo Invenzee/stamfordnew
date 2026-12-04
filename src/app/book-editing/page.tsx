@@ -55,7 +55,7 @@ export default function BookEditingPage() {
         subheading="Strengthen your manuscript with professional editing services that improve clarity, structure, flow, and quality."
         features={features}
         formTitle="Let's Get Started"
-        formSubtitle="Special Offer: Up to 30% Off"
+        formSubtitle="Special Offer: Up to 60% Off"
         formIdPrefix="editing"
       />
       <ProfessionalServices />

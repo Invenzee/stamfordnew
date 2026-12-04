@@ -69,7 +69,7 @@ export default function SelfPublishingLpClient() {
 {/* ================= STICKY TOP ================= */}
 <div className="sp-sticky">
   <div className="promo">
-    Sign up this month and save <b>30%</b> on your publishing package
+    Sign up this month and save <b>60%</b> on your publishing package
     {'\u00a0'}·{'\u00a0'} <a href={PHONE_HREF}>{PHONE_CONVERSION_NUMBER}</a>
   </div>
 
@@ -163,7 +163,7 @@ export default function SelfPublishingLpClient() {
     </div>
 
     <div className="form-card" id="quote">
-      <span className="form-flag">30% off this month</span>
+      <span className="form-flag">60% off this month</span>
       <h2>Get your free manuscript review</h2>
       <p>Send us what you have. An editor reads it and calls you within one business day with an honest opinion and a costed plan.</p>
       <LeadForm idPrefix="hero" />

@@ -126,7 +126,7 @@ export default function BookIllustrationsPage() {
         subheading="Stamford Publishers provides professional illustration services that support your creative vision and help your book connect with readers."
         features={features}
         formTitle="Let's Get Started"
-        formSubtitle="Special Offer: Up to 30% Off"
+        formSubtitle="Special Offer: Up to 60% Off"
         formIdPrefix="illustrations"
       />
       <ServiceGrowthSection

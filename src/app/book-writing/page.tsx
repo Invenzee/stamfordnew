@@ -125,7 +125,7 @@ export default function BookWritingPage() {
         subheading="At Stamford Publishers, we offer personalized writing support designed around your ideas, timeline, and publishing goals."
         features={features}
         formTitle="Let's Get Started"
-        formSubtitle="Special Offer: Up to 30% Off"
+        formSubtitle="Special Offer: Up to 60% Off"
         formIdPrefix="writing"
         callButtonLabel="(562) 573-2551"
       />
